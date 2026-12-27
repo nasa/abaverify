@@ -35,8 +35,8 @@ To run all tests:
 import abaverify as av
 
 
-# Create a classs to group your tests. Follow the same pattern as unittest.
-# You need to create atleast one test class and add at least one test to it in order to do anything useful with this module.
+# Create a class to group your tests. Follow the same pattern as unittest.
+# You need to create at least one test class and add at least one test to it in order to do anything useful with this module.
 # The assumption is that there is one 'test_' function defined for each model. Assertions are run for each nominal expected
 # result defined in the corresponding json file.
 class SingleElementTests(av.TestCase):
